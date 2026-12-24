@@ -1,438 +1,408 @@
 # 🎓 JUST University Management System
+
+<p align="center">
+  <img src="images/image.png" alt="JUST University Management System" width="850">
+</p>
+
+<p align="center">
+  <b>A C++ University Management System for Students, Instructors, and Administrators.</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus" alt="C++">
+  <img src="https://img.shields.io/badge/Concepts-OOP-orange?style=for-the-badge" alt="OOP">
+  <img src="https://img.shields.io/badge/Storage-File%20Handling-green?style=for-the-badge" alt="File Handling">
+  <img src="https://img.shields.io/badge/Project-University%20System-purple?style=for-the-badge" alt="University System">
+</p>
+
+---
+
 ## 📌 Table of Contents
-- [Demo Video](#Demo-Video)
-- [Project Documentation](#Project-Documentation)
-- [Installation / How to Run](#installation--how-to-run)
-- [Project Overview](#project-overview)
-- [Developers](#developers)
-- [Student Features](#student-features)
-  - [Login](#login)
-  - [View Personal Information](#view-personal-information)
-  - [View Registered Courses](#view-registered-courses)
-  - [View Grades](#view-grades)
-  - [Unregister from Course](#unregister-from-course)
-  - [Register for a Course](#register-for-a-course)
-  - [Submit Report or Complaint](#submit-report-or-complaint)
-  - [Edit Profile](#edit-profile)
-  - [View Passed Courses & Academic Summary](#view-passed-courses--academic-summary)
-- [Instructor Features](#instructor-features)
-  - [View My Courses](#view-my-courses)
-  - [View Students in My Courses](#view-students-in-my-courses)
-  - [Submit a Complaint](#submit-a-complaint)
-  - [Edit My Profile](#edit-my-profile)
-- [Admin Role](#admin-role)
-  - [Student Management](#student-management)
-    - [Add Student](#1-add-student)
-    - [Edit Student](#2-edit-student)
-    - [Delete Student](#3-delete-student)
-    - [Search Student](#4-search-student)
-    - [Show All Students](#5-show-all-students)
-    - [Back to Main Menu](#6-back-to-main-menu)
-  - [Course Management](#course-management)
-    - [Add Course](#1-add-course)
-    - [Edit Course](#2-edit-course)
-    - [Delete Course](#3-delete-course)
-    - [Show All Courses](#4-show-all-courses)
-    - [Back to Main Menu](#5-back-to-main-menu)
-  - [Registration Management](#registration-management)
-    - [Register Student in Course](#1-register-student-in-course)
-    - [Unregister Student](#2-unregister-student)
-    - [Show Student's Courses](#3-show-students-courses)
-    - [Show Course's Students](#4-show-courses-students)
-    - [Back to Main Menu](#5-back-to-main-menu)
-  - [Grades Management](#grades-management)
-    - [Add/Edit Grade](#1-addedit-grade)
-    - [Show Student Grades](#2-show-student-grades)
-    - [Back to Main Menu](#3-back-to-main-menu)
-  - [Reports Management](#reports-management)
-    - [Complaints Box](#1-complaints-box)
-    - [Complete Statistics](#2-complete-statistics)
-    - [Skipped Subjects Marks](#3-skipped-subjects-marks)
-    - [Back to Main Menu](#4-back-to-main-menu)
-    - [Conclusion](#Conclusion)
----
-#### Demo Video
-## 🎥Demo Video
 
-[![Watch the video](https://img.youtube.com/vi/EupT7OqhwVM/0.jpg)](https://youtu.be/EupT7OqhwVM?feature=shared)
----
-#### Project Documentation  
-## 📄 Project Documentation  
-
-
-You can read the full project report on [Google Drive](https://drive.google.com/file/d/1YnTryV2wD49HmWCfngDJXf2G0OO8REt-/view?usp=sharing).
----
-##  Installation / How to Run
-**Goal:** Make it easy for anyone to run the project without issues.
-
-### Steps:
-
-1. **Clone the repository**: Download the project to your computer using the link: https://github.com/yanal1234/University-system.git
-
-2. **Enter the project folder**: Open the folder named `University-system`.
-
-3. **Compile the code**: Use a C++ compiler to compile all `.cpp` files into an executable. For example, you can use `g++ *.cpp -o university_system`.
-
-4. **Run the program**: Open the compiled executable (for example, `university_system`) to start using the system.
-
-💡 **Tip:** Anyone can try the project quickly without needing extra instructions.
+- [Overview](#-project-overview)
+- [Demo Video](#-demo-video)
+- [Key Features](#-key-features)
+  - [Student Portal](#-student-portal)
+  - [Instructor Portal](#-instructor-portal)
+  - [Admin Panel](#-admin-panel)
+- [Screenshots](#-screenshots)
+- [Technical Concepts](#-technical-concepts)
+- [Installation & Usage](#-installation--usage)
+- [Project Documentation](#-project-documentation)
+- [Team Members](#-team-members)
+- [Future Improvements](#-future-improvements)
+- [Conclusion](#-conclusion)
 
 ---
-#### Project Overview
+
 ## 📖 Project Overview
-![alt text](images/image.png)
-The **JUST University Management System** is a comprehensive project developed in C++, designed to simulate a real-world university environment. This system provides advanced solutions for managing all academic and administrative operations, making it an effective tool for students, teachers, and administrators.
 
-The project's primary goal is to deliver a centralized system that facilitates interaction among all involved parties. It covers essential aspects such as:
-* **User Data Management:** Organizing and storing information for students, teachers, and administrators.
-* **Academic Operations:** Streamlining course registration, withdrawal, and the viewing of academic records.
-* **Grades Management:** A fully integrated system for adding and automatically updating student grades.
-* **Effective Communication:** Providing a mechanism for complaints and reports to ensure continuous communication between users and the administration.
+The **JUST University Management System** is a C++ application developed to simulate the academic and administrative operations of a university.
 
-The system was built using **Object-Oriented Programming (OOP)**, applying advanced concepts like **Inheritance** and **Encapsulation**. It also utilizes **data templates** to provide greater flexibility in data management. Furthermore, it relies on **text files** for permanent data storage, ensuring that no data is lost when the program is closed.
----
-#### Developers
-## 👨‍💻 Developers
+The system provides a centralized environment where students, instructors, and administrators can interact with academic information and perform their respective tasks through role-based menus.
 
-This project was developed by the *JUST Logic Team*, a group of first-year students at Jordan University of Science and Technology. Despite being in our first academic year, we aimed to demonstrate strong capabilities in:
+It aims to simplify common university operations, including course registration, grade management, student records, academic progress tracking, and communication with the administration.
 
-- Object-Oriented Programming (OOP)
-- Task distribution and team collaboration
-- Project planning and execution
+Built using **Object-Oriented Programming (OOP)** principles, the project demonstrates concepts such as inheritance, encapsulation, and templates. It also uses file handling to store information persistently, allowing data to remain available after the application is closed.
 
-### Team Members:
+### 🎯 Project Goals
 
-- **Omar Abu Jalboush** – *Computer Science*  
-- **Yanal Abed** – *Computer Science*  
-- **Mohammad Hanandeh** – *Software Engineering*
-### 🌐 Contact & GitHub Profiles
-
-- **Omar Abu Jalboush**  
-  - GitHub: [omarabujalbosh](https://github.com/omarabujalbosh)  
-  - Email: osabujalbosh24@cit.just.edu.jo  
-
-- **Yanal Abed**  
-  - GitHub: [yanal1234](https://github.com/yanal1234)  
-  - Email: mahmoodabed24@gmail.com  
-
-- **Mohammad Hanandeh**  
-  - GitHub: [mohanandeh](https://github.com/mohanandeh)  
-  - Email: iljoahhanandeh06@gmail.com
+- Provide separate functionality for students, instructors, and administrators.
+- Organize student information and academic records.
+- Simplify course registration and withdrawal.
+- Manage course grades and academic progress.
+- Support communication through reports and complaints.
+- Practice object-oriented design and persistent data storage in C++.
 
 ---
-#### Student Features
-## 🎓 Student Features
-![alt text](images/image-1.png)
-The **Student Section** of the system offers a dynamic and interactive interface that empowers students to engage with the platform efficiently. Through a set of automated tools and clearly structured options, students can:
 
-- Monitor their academic progress in real time  
-- Access personal and course-related information  
-- Perform essential academic tasks with ease  
+## 🎥 Demo Video
 
-This section is designed to streamline the student experience by providing intuitive access to grades, schedules, assignments, and communication tools—all in one place.
-####  Login
-### 🔐 Login
-![alt text](<images/WhatsApp Image 2025-09-17 at 22.20.54_68368828.jpg>)
-Students can securely log in using their unique credentials. This ensures personalized access and protects academic data.
-####  View Personal Information
-### 🧍 View Personal Information
-![alt text](images/image-9.png)
-Displays the student’s full name, university ID, major, and academic level. Helps verify and manage profile details.
-#### View Registered Courses
-### 📚 View Registered Courses
-![alt text](images/image-10.png)
-Lists all courses the student is currently enrolled in, including:
-- Course name
-- Course code
-- Instructor name
-- Credit hours
-#### View Grades
-### 📊 View Grades
-![alt text](images/image-11.png)
-Allows students to track their performance in each course:
-- Midterm grade
-- Final grade
-- Total grade
-- Grade status (e.g., Passed, Failed)
-#### Unregister from Course
-### 📤Unregister from Course
-![alt text](images/image-13.png)
-![alt text](<images/Screenshot 2025-09-17 234953.png>)
-![alt text](images/image-18.png)
-Students can withdraw from any registered course by entering the corresponding line number of the course in their list.  
-This action updates the course list and reflects the withdrawal immediately within the system.
-#### Register for a Course
-### ➕ Register for a Course
-![alt text](images/image-17.png)
-![alt text](images/image-12.png)
-![alt text](images/image-13.png)
-Students can register for any available course by entering the corresponding line number of the course from the offered list.  
-Once selected, the course is added to the student's registered courses and reflected immediately within their academic profile.
+Watch the system in action:
 
-### 📝 Submit Report or Complaint
-![alt text](images/image-14.png)
-![alt text](images/image-15.png)
-Students can send reports or complaints directly to the administration through the system.  
-This feature facilitates clear and structured communication between students and administrative staff by allowing:
+<p align="center">
+  <a href="https://youtu.be/EupT7OqhwVM">
+    <img src="https://img.youtube.com/vi/EupT7OqhwVM/0.jpg" alt="JUST University Management System Demo" width="800">
+  </a>
+</p>
 
-- Submission of a written message describing the issue or feedback  
-- Automatic identification of the sender’s role (Student or Instructor)  
-- Display of the sender’s university ID alongside the message  
-
-This ensures that administrators receive complete context when reviewing submissions, making it easier to respond appropriately and efficiently.
-### 🛠️ Edit Profile
-![alt text](images/image-16.png)
-Students can update their personal information through the system.
-This includes modifying details such as:
-
-- Full name
--Password
-
-This feature ensures that student records remain accurate and up to date, while also allowing students to maintain account security.
-
-### 🎓 View Passed Courses & Academic Summary
-![alt text](images/image-19.png)
-Students can access a summary of all previously passed courses through this feature.  
-The system displays:
-
-- Names and codes of all successfully completed subjects  
-- Final grades for each passed course  
-- Total number of credit hours completed  
-- Current GPA based on passed subjects
-
-This feature helps students track their academic progress and performance over time in a clear and organized way.
----
-
-## 👨‍🏫 Instructor Features
-![alt text](images/image-2.png)
-The **Instructor Section** of the system provides essential tools that help instructors manage their courses and communicate with administration effectively. Each feature is designed to streamline academic responsibilities and maintain accurate profile data.
-
-### 📚 View My Courses
-Displays a list of all courses currently taught by the instructor.  
-Includes course names, codes, and relevant academic details.
-
-### 👥 View Students in My Courses
-![alt text](images/image-21.png)
-Allows instructors to view the list of enrolled students for each course.  
-Provides student names and university IDs for easy reference and management.
-#### Submit a Complaint
-### 📝 Submit a Complaint
-![alt text](images/image-20.png)
-![alt text](images/image-22.png)
-Instructors can send formal complaints or reports to the administration.  
-The system automatically includes:
-- Instructor role and university ID  
-- Message content  
-This ensures that the administration receives complete context for each submission.
-#### Edit My Profile
-### 🛠️ Edit My Profile
-![alt text](images/image-23.png)
-Instructors can update their personal account information, including:
-- Full name  
-- University ID  
-- Password  
-This feature helps maintain accurate records and ensures account security.
----
-#### Admin Role  
-## 🛡️ Admin Role  
-
-### Overview  
-The **Admin** is the core and central authority of the University Management System.  
-They have full access to academic and administrative operations, ensuring:  
-- System integrity and security.  
-- Coordination between students, instructors, and courses.  
-- Monitoring complaints, reports, and statistics.  
-
-In short, the **Admin** acts as the main control point for all academic entities.  
+<p align="center">
+  <a href="https://youtu.be/EupT7OqhwVM"><b>▶ Watch the Full Demo on YouTube</b></a>
+</p>
 
 ---
-##### Student Management  
-### 👨‍🎓 Student Management  
 
-#### Overview  
-This module provides the Admin with full control over student accounts and records.  
-From here, the Admin can add, edit, delete, search, or display all students.  
+## ✨ Key Features
 
-##### [1] Add Student  
-![alt text](images/image-3.png)  
-![alt text](images/image-11.png)  
-- Create a new student account.  
-- Collect details (name, gender, email, phone, college, department, major, etc.).  
-- Generate a unique Student ID automatically.  
-- Save data into the system and update storage files.  
+The application provides three main user roles, each with its own set of features and responsibilities.
 
-##### [2] Edit Student  
-![alt text](images/image-4.png)  
-![alt text](images/image-5.png)  
-- Modify an existing student’s details.  
-- Search by Student ID.  
-- Update fields such as name, contact info, academic status, GPA, or study level.  
+### 🎓 Student Portal
 
-##### [3] Delete Student  
-![alt text](images/image-6.png)  
-- Permanently remove a student from the system.  
-- Delete personal and academic data from records.  
+The Student Portal allows students to manage their academic information and perform common university tasks.
 
-##### [4] Search Student  
-![alt text](images/image-7.png)  
-![alt text](images/image-8.png)  
-- Find a student using their ID.  
-- Display detailed personal and academic information.  
+| Feature | Description |
+|---|---|
+| **Login** | Access the system using personal credentials. |
+| **Personal Information** | View personal details, university ID, major, and academic level. |
+| **Registered Courses** | View enrolled courses, course codes, instructors, and credit hours. |
+| **View Grades** | Check midterm, final, and total grades, along with course status. |
+| **Course Withdrawal** | Unregister from currently registered courses. |
+| **Course Registration** | Register for available courses. |
+| **Reports & Complaints** | Submit written reports or complaints to the administration. |
+| **Edit Profile** | Update personal information and password. |
+| **Academic Summary** | View passed courses, completed credit hours, final grades, and GPA. |
 
-##### [5] Show All Students  
-- Display all students registered in the system.  
-- Includes Student ID, name, and basic academic details.  
+#### Student Screenshots
 
-##### [6] Back to Main Menu  
-- Return to the Admin Main Menu without making changes.  
+<p align="center">
+  <img src="images/image-1.png" alt="Student Portal" width="800">
+</p>
 
----
-#### Course Management 
-### 📚 Course Management  
+**Personal Information**
 
-#### Overview  
-This module allows the Admin to manage all courses offered by the university (add, edit, delete, or view).  
+<p align="center">
+  <img src="images/image-9.png" alt="Student Personal Information" width="800">
+</p>
 
-##### [1] Add Course  
-![alt text](images/image-9.png)  
-![alt text](images/image-12.png)  
-- Create a new course.  
-- Enter details (course code, name, credit hours, department, instructor, schedule, location, capacity).  
-- Store the course in the course list and update files.  
+**Registered Courses & Grades**
 
-##### [2] Edit Course  
-![alt text](images/image-13.png)  
-![alt text](images/image-14.png)  
-- Modify an existing course.  
-- Search by course code.  
-- Update fields such as course name, credit hours, instructor, or capacity.  
+<p align="center">
+  <img src="images/image-10.png" alt="Registered Courses" width="800">
+  <br>
+  <img src="images/image-11.png" alt="Student Grades" width="800">
+</p>
 
-##### [3] Delete Course  
-- Permanently remove a course.  
-- Ensure students and instructors linked to the course are updated.  
+**Course Registration & Withdrawal**
 
-##### [4] Show All Courses  
-- Display all courses currently available in the system.  
-- Includes details: course code, name, credit hours, instructor, schedule, and capacity.  
+<p align="center">
+  <img src="images/image-12.png" alt="Course Registration" width="800">
+  <br>
+  <img src="images/image-13.png" alt="Course Selection" width="800">
+  <br>
+  <img src="images/image-17.png" alt="Course Registration Interface" width="800">
+  <br>
+  <img src="images/image-18.png" alt="Course Withdrawal Interface" width="800">
+</p>
 
-##### [5] Back to Main Menu  
-- Return to the Admin Main Menu.  
+**Reports, Profile & Academic Summary**
+
+<p align="center">
+  <img src="images/image-14.png" alt="Student Report" width="800">
+  <br>
+  <img src="images/image-15.png" alt="Student Complaint" width="800">
+  <br>
+  <img src="images/image-16.png" alt="Edit Student Profile" width="800">
+  <br>
+  <img src="images/image-19.png" alt="Academic Summary" width="800">
+</p>
 
 ---
-#### Registration Management 
-### 📝 Registration Management  
 
-#### Overview  
-This module allows the Admin to manage course registrations.  
-The Admin can register or unregister students, view student’s courses, or see students enrolled in a specific course.  
+### 👨‍🏫 Instructor Portal
 
-##### [1] Register Student in Course  
-![alt text](images/image-15.png)  
-- Register a student into a specific course.  
+The Instructor Portal provides instructors with tools to manage their teaching information and communicate with the administration.
 
-##### [2] Unregister Student  
-![alt text](images/image-16.png)  
-- Remove a student from a course.  
+| Feature | Description |
+|---|---|
+| **View My Courses** | Display courses currently assigned to the instructor. |
+| **View Enrolled Students** | View students registered in the instructor's courses, including names and university IDs. |
+| **Submit Complaints** | Send reports or complaints to the administration. |
+| **Edit Profile** | Update account information, including name, university ID, and password. |
 
-##### [3] Show Student's Courses  
-![alt text](images/image-17.png)  
-![alt text](images/image-18.png)  
-- Display all courses a student is currently enrolled in.  
+#### Instructor Screenshots
 
-##### [4] Show Course's Students  
-![alt text](images/image-19.png)  
-- Display all students registered in a given course.  
-
-##### [5] Back to Main Menu  
-- Return to the Admin Main Menu.  
-
----
-#### Grades Management  
-### 🏆 Grades Management  
-
-#### Overview  
-This module allows the Admin to manage student grades.  
-The Admin can add or edit grades and view student grade histories across courses.  
-
-##### [1] Add/Edit Grade  
-![alt text](images/image-23.png)  
-- Add or update grades for a student.  
-- Supports multiple assessments: First Exam, Second Exam, Midterm, Final.  
-
-##### [2] Show Student Grades  
-![alt text](images/image-22.png)  
-- View grades of a specific student across all their courses.  
-- Shows individual assessments and total grade.  
-
-##### [3] Back to Main Menu  
-- Return to the Admin Main Menu.  
+<p align="center">
+  <img src="images/image-2.png" alt="Instructor Portal" width="800">
+  <br>
+  <img src="images/image-21.png" alt="Students Enrolled in Instructor Courses" width="800">
+  <br>
+  <img src="images/image-20.png" alt="Instructor Complaint" width="800">
+  <br>
+  <img src="images/image-22.png" alt="Instructor Complaint Details" width="800">
+  <br>
+  <img src="images/image-23.png" alt="Instructor Profile" width="800">
+</p>
 
 ---
-#### Reports Management
-### 📊 Reports Management  
 
-#### Overview  
-This module provides reports and statistics across the entire system.  
-The Admin can review complaints, analyze statistics, and track skipped subjects.  
+### 🛡️ Admin Panel
 
-##### [1] Complaints Box  
-![alt text](<images/WhatsApp Image 2025-09-18 at 01.52.17_98bb7390.jpg>)
-- View all complaints submitted by students or instructors.  
-- Review and resolve academic or administrative issues.  
+The Admin role provides centralized access to the system's academic and administrative operations.
 
-##### [2] Complete Statistics  
-- View system-wide statistics for students, instructors, and courses.  
-- Includes total numbers and academic trends.  
+Administrators can manage students, courses, registrations, grades, reports, and system-wide statistics.
 
-##### [3] Skipped Subjects Marks  
-![alt text](<images/WhatsApp Image 2025-09-18 at 01.52.51_b87467ea.jpg>)
-- Track subjects that students skipped.  
-- Review marks and performance in missed courses.  
+#### 1. Student Management
 
-##### [4] Back to Main Menu  
-- Return to the Admin Main Menu.  
+Administrators can:
+
+- Add new student accounts.
+- Automatically generate unique student IDs.
+- Edit existing student information.
+- Delete student records.
+- Search for students using their IDs.
+- Display all registered students.
+
+<p align="center">
+  <img src="images/image-3.png" alt="Add Student" width="800">
+  <br>
+  <img src="images/image-4.png" alt="Edit Student" width="800">
+  <br>
+  <img src="images/image-5.png" alt="Update Student Information" width="800">
+  <br>
+  <img src="images/image-6.png" alt="Delete Student" width="800">
+  <br>
+  <img src="images/image-7.png" alt="Search Student" width="800">
+  <br>
+  <img src="images/image-8.png" alt="Student Search Results" width="800">
+</p>
+
+#### 2. Course Management
+
+Administrators can manage the university's available courses.
+
+- Add new courses.
+- Edit existing course information.
+- Delete courses.
+- Display all available courses.
+- Manage course details such as course code, name, credit hours, department, instructor, schedule, location, and capacity.
+
+<p align="center">
+  <img src="images/image-9.png" alt="Course Management" width="800">
+  <br>
+  <img src="images/image-12.png" alt="Add Course" width="800">
+  <br>
+  <img src="images/image-13.png" alt="Edit Course" width="800">
+  <br>
+  <img src="images/image-14.png" alt="Course Information" width="800">
+</p>
+
+#### 3. Registration Management
+
+Administrators can manage the relationship between students and courses.
+
+- Register students in courses.
+- Unregister students from courses.
+- Display all courses registered by a specific student.
+- Display all students enrolled in a specific course.
+
+<p align="center">
+  <img src="images/image-15.png" alt="Register Student in Course" width="800">
+  <br>
+  <img src="images/image-16.png" alt="Unregister Student" width="800">
+  <br>
+  <img src="images/image-17.png" alt="Student Course List" width="800">
+  <br>
+  <img src="images/image-18.png" alt="Course Registration Details" width="800">
+  <br>
+  <img src="images/image-19.png" alt="Course Students" width="800">
+</p>
+
+#### 4. Grades Management
+
+Administrators can manage student grades and review academic performance.
+
+- Add or update student grades.
+- Manage assessment results, including First Exam, Second Exam, Midterm, and Final.
+- Display a student's grades across registered courses.
+- View individual assessment marks and total grades.
+
+<p align="center">
+  <img src="images/image-23.png" alt="Grades Management" width="800">
+  <br>
+  <img src="images/image-22.png" alt="Student Grade Details" width="800">
+</p>
+
+#### 5. Reports & Statistics
+
+The Reports Management section provides administrative tools for reviewing submitted complaints and monitoring academic information.
+
+- **Complaints Box:** Review reports and complaints submitted by students and instructors.
+- **Complete Statistics:** View system-wide statistics related to students, instructors, and courses.
+- **Skipped Subjects Marks:** Review information and marks related to skipped subjects.
+
 ---
-#### Conclusion
+
+## 🖼️ Screenshots
+
+The screenshots above demonstrate the main interfaces and workflows of the application, covering the Student, Instructor, and Admin roles.
+
+They illustrate how users interact with the system and access the available academic and administrative features.
+
+---
+
+## 🧠 Technical Concepts
+
+This project was developed in **C++** and applies several important programming concepts.
+
+| Concept | How It Is Used |
+|---|---|
+| **Object-Oriented Programming** | Organizing the system into classes and related responsibilities. |
+| **Encapsulation** | Structuring data and operations within classes. |
+| **Inheritance** | Reusing common functionality across related user roles. |
+| **Templates** | Providing reusable and flexible data-handling components. |
+| **File Handling** | Reading and writing information to text files. |
+| **Data Management** | Organizing student, instructor, course, registration, and grade information. |
+| **Input Handling** | Processing user choices through interactive menus. |
+
+### Data Persistence
+
+The application uses text files for persistent data storage.
+
+This allows the system to save information and retrieve it when the application runs again, instead of relying only on temporary runtime data.
+
+---
+
+## ⚙️ Installation & Usage
+
+### Requirements
+
+- A C++ compiler such as `g++`.
+- A terminal or command-line environment.
+- GNU Make is not required for the compilation command below.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/yx-up/University-system.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd University-system
+```
+
+### 3. Compile the Project
+
+If all `.cpp` source files are located in the same directory, compile them using:
+
+```bash
+g++ *.cpp -o university_system
+```
+
+### 4. Run the Application
+
+On Linux or macOS:
+
+```bash
+./university_system
+```
+
+On Windows:
+
+```bash
+university_system.exe
+```
+
+Follow the displayed menus to navigate through the available roles and features.
+
+---
+
+## 📄 Project Documentation
+
+For a more detailed explanation of the project, its design, and implementation, check the full project report:
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1YnTryV2wD49HmWCfngDJXf2G0OO8REt-/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Google%20Drive-View%20Project%20Report-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="View Project Report">
+  </a>
+</p>
+
+---
+
+## 👨‍💻 Team Members
+
+This project was developed collaboratively by the **JUST Logic Team**, a group of first-year students at Jordan University of Science and Technology.
+
+### Team
+
+| Name | Major | GitHub |
+|---|---|---|
+| **Omar Abu Jalboush** | Computer Science | [@omarabujalbosh](https://github.com/omarabujalbosh) |
+| **Yanal Abed** | Computer Science | [@yx-up](https://github.com/yx-up) |
+| **Mohammad Hanandeh** | Software Engineering | [@mohanandeh](https://github.com/mohanandeh) |
+
+### Collaboration
+
+Working as a team allowed us to practice:
+
+- Dividing project responsibilities.
+- Coordinating development tasks.
+- Integrating different parts of a shared C++ application.
+- Planning and implementing a larger software project.
+- Collaborating to solve programming and design challenges.
+
+---
+
+## 🚀 Future Improvements
+
+Possible directions for extending the project include:
+
+- Developing a graphical user interface (GUI).
+- Adding database integration instead of text-file storage.
+- Introducing network-based access for multiple users.
+- Improving authentication and account security.
+- Adding more academic reports and analytics.
+- Expanding course scheduling and registration capabilities.
+
+---
+
 ## 🔚 Conclusion
 
-The JUST University Management System is a comprehensive project that demonstrates our ability to design, implement, and manage a fully functional university environment using C++.  
+The **JUST University Management System** was an opportunity to apply C++ programming concepts to a practical, real-world-inspired application.
 
-This system not only showcases advanced programming concepts like OOP, inheritance, and templates, but also emphasizes real-world usability with features for students, instructors, and administrators.  
+Through this project, we explored object-oriented design, inheritance, encapsulation, templates, file handling, and collaborative software development.
 
-We hope this project serves as a valuable reference and inspires further development, including future enhancements such as GUI integration, network support, and additional automation.  
+More importantly, we experienced how different components can work together to build a system that serves multiple user roles and handles interconnected academic information.
 
-Thank you for exploring our work!
+This project represents an important step in our journey as software developers and provides a foundation for further learning and improvement.
 
+---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<p align="center">
+  <b>JUST Logic Team</b>
+  <br>
+  Jordan University of Science and Technology
+  <br><br>
+  <i>Built with C++, teamwork, and a passion for problem solving.</i>
+</p>
