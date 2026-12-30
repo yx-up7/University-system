@@ -359,7 +359,7 @@ This project was developed collaboratively by the **JUST Logic Team**, a group o
 | Name | Major | GitHub |
 |---|---|---|
 | **Omar Abu Jalboush** | Computer Science | [@omarabujalbosh](https://github.com/omarabujalbosh) |
-| **Yanal Abed** | Computer Science | [@yx-up](https://github.com/yx-up) |
+| **Yanal Abed** | Computer Science | [@yx-up7](https://github.com/yx-up7) |
 | **Mohammad Hanandeh** | Software Engineering | [@mohanandeh](https://github.com/mohanandeh) |
 
 ### Collaboration
